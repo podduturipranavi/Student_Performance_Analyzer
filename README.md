@@ -1,3 +1,2 @@
-Student Performance Analyzer is a web-based application that helps evaluate and rank students based on their academic performance. It allows users to add student records, calculate average marks, search students by ID, and identify top performers. The project demonstrates DSA concepts such as Searching, Sorting, and Greedy Algorithms using HTML, CSS, and JavaScript. It is designed as a practical educational tool suitable for hackathons and academic projects.
-team members : Podduturi Pranavi
-Bachangari siri
+**Student Performance Analyzer** is a web-based application that analyzes student performance using subject marks. It enables student ranking, topper identification, and record searching through DSA concepts like Searching, Sorting, and Greedy Algorithms. Built with HTML, CSS, and JavaScript, it provides an interactive and efficient academic performance management system.
+Team members:Pranavi , Siri
