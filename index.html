@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Student Performance & Recommendation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎓 Smart Student Performance & Recommendation System</h1>
+        <p>CFAI Mini Project</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Add Student -->
+        <div class="card">
+            <h2>➕ Add Student</h2>
+
+            <form id="studentForm">
+
+                <input type="text" id="name" placeholder="Student Name" required>
+
+                <input type="number" id="studentId" placeholder="Student ID" required>
+
+                <input type="number" id="math" placeholder="Math Marks" required>
+
+                <input type="number" id="science" placeholder="Science Marks" required>
+
+                <input type="number" id="english" placeholder="English Marks" required>
+
+                <input type="number" id="programming" placeholder="Programming Marks" required>
+
+                <input type="number" id="aptitude" placeholder="Aptitude Marks" required>
+
+                <button type="submit">
+                    Add Student
+                </button>
+
+            </form>
+        </div>
+
+        <!-- Dashboard -->
+        <div class="card">
+            <h2>📊 Dashboard</h2>
+
+            <div class="stats">
+
+                <div class="stat-box">
+                    <h3>Total Students</h3>
+                    <p id="totalStudents">0</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Class Average</h3>
+                    <p id="classAverage">0</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Top Performer</h3>
+                    <p id="topPerformer">-</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Search -->
+        <div class="card">
+            <h2>🔍 Student Search (Binary Search)</h2>
+
+            <input
+                type="number"
+                id="searchId"
+                placeholder="Enter Student ID">
+
+            <button onclick="searchStudent()">
+                Search
+            </button>
+
+            <div id="searchResult"></div>
+        </div>
+
+        <!-- Ranking -->
+        <div class="card">
+            <h2>🏆 Student Ranking (Merge Sort)</h2>
+
+            <button onclick="generateRanking()">
+                Generate Ranking
+            </button>
+
+            <ul id="rankingList"></ul>
+        </div>
+
+        <!-- Greedy -->
+        <div class="card">
+            <h2>🚀 Hackathon Team Selection (Greedy Algorithm)</h2>
+
+            <button onclick="selectHackathonTeam()">
+                Select Team
+            </button>
+
+            <ul id="hackathonTeam"></ul>
+        </div>
+
+        <!-- Student Records -->
+        <div class="card">
+            <h2>📋 Student Records</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Average</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
